@@ -1,0 +1,260 @@
+[debug] [2026-06-24T18:44:47.006Z] ----------------------------------------------------------------------
+[debug] [2026-06-24T18:44:47.010Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ralle\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2026-06-24T18:44:47.010Z] CLI Version:   15.22.1
+[debug] [2026-06-24T18:44:47.010Z] Platform:      win32
+[debug] [2026-06-24T18:44:47.011Z] Node Version:  v22.13.1
+[debug] [2026-06-24T18:44:47.011Z] Detected Agent: unknown
+[debug] [2026-06-24T18:44:47.011Z] Time:          Wed Jun 24 2026 14:44:47 GMT-0400 (hora estándar de Chile)
+[debug] [2026-06-24T18:44:47.011Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-24T18:44:49.214Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-06-24T18:44:49.214Z] > authorizing via signed-in user (r.allendes.osorio@gmail.com)
+[debug] [2026-06-24T18:44:49.321Z] java version "21.0.10" 2026-01-20 LTS
+
+[debug] [2026-06-24T18:44:49.322Z] Java(TM) SE Runtime Environment (build 21.0.10+8-LTS-217)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.10+8-LTS-217, mixed mode, sharing)
+
+[debug] [2026-06-24T18:44:49.348Z] Parsed Java major version: 21
+[info] i  emulators: Starting emulators: functions, firestore, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions, firestore, extensions"}}
+[debug] [2026-06-24T18:44:49.351Z] Checked if tokens are valid: false, expires at: 1782327532838
+[debug] [2026-06-24T18:44:49.351Z] Checked if tokens are valid: false, expires at: 1782327532838
+[debug] [2026-06-24T18:44:49.351Z] > refreshing access token with scopes: []
+[debug] [2026-06-24T18:44:49.354Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-06-24T18:44:49.354Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-06-24T18:44:49.413Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-06-24T18:44:49.413Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-06-24T18:44:49.428Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/gestion-app-core [none]
+[debug] [2026-06-24T18:44:49.687Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/gestion-app-core 200
+[debug] [2026-06-24T18:44:49.688Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/gestion-app-core {"projectNumber":"477952677511","projectId":"gestion-app-core","lifecycleState":"ACTIVE","name":"gestion-app-core","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-06-24T16:48:44.650Z"}
+[debug] [2026-06-24T18:44:49.705Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-06-24T18:44:49.705Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-06-24T18:44:49.705Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-06-24T18:44:49.705Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-06-24T18:44:49.713Z] Write emulator hub locator at C:\Users\ralle\AppData\Local\Temp\hub-gestion-app-core.json
+[debug] [2026-06-24T18:44:49.721Z] [Extensions] Started Extensions emulator, this is a noop.
+[debug] [2026-06-24T18:44:49.728Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-06-24T18:44:49.728Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-06-24T18:44:49.728Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-06-24T18:44:49.729Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, auth, database, hosting, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, auth, database, hosting, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-06-24T18:44:49.746Z] defaultcredentials: writing to file C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json
+[debug] [2026-06-24T18:44:49.747Z] Setting GAC to C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ralle\\AppData\\Roaming\\firebase\\r_allendes.osorio_gmail.com_application_default_credentials.json"}}
+[debug] [2026-06-24T18:44:49.748Z] Checked if tokens are valid: true, expires at: 1782330288414
+[debug] [2026-06-24T18:44:49.748Z] Checked if tokens are valid: true, expires at: 1782330288414
+[debug] [2026-06-24T18:44:49.748Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/gestion-app-core/adminSdkConfig [none]
+[debug] [2026-06-24T18:44:50.068Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/gestion-app-core/adminSdkConfig 200
+[debug] [2026-06-24T18:44:50.068Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/gestion-app-core/adminSdkConfig {"projectId":"gestion-app-core","storageBucket":"gestion-app-core.firebasestorage.app"}
+[warn] !  firestore: Cloud Firestore Emulator does not support multiple databases yet. {"metadata":{"emulator":{"name":"firestore"},"message":"Cloud Firestore Emulator does not support multiple databases yet."}}
+[warn] !  firestore: Did not find a Cloud Firestore rules file specified in a firebase.json config file. {"metadata":{"emulator":{"name":"firestore"},"message":"Did not find a Cloud Firestore rules file specified in a firebase.json config file."}}
+[warn] !  firestore: The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration. {"metadata":{"emulator":{"name":"firestore"},"message":"The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration."}}
+[debug] [2026-06-24T18:44:50.092Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-06-24T18:44:50.092Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2026-06-24T18:44:50.093Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\ralle\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.21.0.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--database-edition","standard","--project_id","gestion-app-core","--single_project_mode",true,"--functions_emulator","127.0.0.1:5001"],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","database-edition","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\ralle\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.21.0.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--database-edition\",\"standard\",\"--project_id\",\"gestion-app-core\",\"--single_project_mode\",true,\"--functions_emulator\",\"127.0.0.1:5001\"],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"database-edition\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[info] +  firestore: Firestore Emulator was started in standard edition. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator was started in standard edition."}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[debug] [2026-06-24T18:44:51.936Z] [Extensions] Connecting Extensions emulator, this is a noop.
+[info] i  functions: Watching "C:\Users\ralle\Desktop\gestion-app\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\Users\\ralle\\Desktop\\gestion-app\\functions\" for Cloud Functions..."}}
+[debug] [2026-06-24T18:44:51.939Z] Validating nodejs source
+[debug] [2026-06-24T18:44:53.429Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1"
+  },
+  "private": true
+}
+[debug] [2026-06-24T18:44:53.430Z] Building nodejs source
+[debug] [2026-06-24T18:44:53.430Z] Failed to find version of module node: reached end of search path C:\Users\ralle\Desktop\gestion-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-06-24T18:44:53.433Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-06-24T18:44:53.446Z] Found firebase-functions binary at 'C:\Users\ralle\Desktop\gestion-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8679
+
+[debug] [2026-06-24T18:44:54.739Z] Got response from /__/functions.yaml {"endpoints":{},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2026-06-24T18:44:58.776Z] defaultcredentials: writing to file C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json
+[debug] [2026-06-24T18:44:58.777Z] Setting GAC to C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ralle\\AppData\\Roaming\\firebase\\r_allendes.osorio_gmail.com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: . {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: ."}}
+[debug] [2026-06-24T18:44:58.794Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────┬────────────────┬──────────────────────────────────┐
+│ Emulator   │ Host:Port      │ View in Emulator UI              │
+├────────────┼────────────────┼──────────────────────────────────┤
+│ Functions  │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions  │
+├────────────┼────────────────┼──────────────────────────────────┤
+│ Firestore  │ 127.0.0.1:8080 │ http://127.0.0.1:4000/firestore  │
+├────────────┼────────────────┼──────────────────────────────────┤
+│ Extensions │ 127.0.0.1:5001 │ http://127.0.0.1:4000/extensions │
+└────────────┴────────────────┴──────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+┌─────────────────────────┬───────────────┬─────────────────────┐
+│ Extension Instance Name │ Extension Ref │ View in Emulator UI │
+└─────────────────────────┴───────────────┴─────────────────────┘
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-06-24T18:50:44.616Z] File C:\Users\ralle\Desktop\gestion-app\functions\index.js changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\Users\\ralle\\Desktop\\gestion-app\\functions\\index.js changed, reloading triggers"}}
+[debug] [2026-06-24T18:50:45.626Z] Validating nodejs source
+[debug] [2026-06-24T18:50:46.831Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1"
+  },
+  "private": true
+}
+[debug] [2026-06-24T18:50:46.831Z] Building nodejs source
+[debug] [2026-06-24T18:50:46.831Z] Failed to find version of module node: reached end of search path C:\Users\ralle\Desktop\gestion-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-06-24T18:50:46.833Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-06-24T18:50:46.845Z] Found firebase-functions binary at 'C:\Users\ralle\Desktop\gestion-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8790
+
+[debug] [2026-06-24T18:50:47.870Z] Got response from /__/functions.yaml {"endpoints":{},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2026-06-24T18:50:51.906Z] defaultcredentials: writing to file C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json
+[debug] [2026-06-24T18:50:51.907Z] Setting GAC to C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ralle\\AppData\\Roaming\\firebase\\r_allendes.osorio_gmail.com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: . {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: ."}}
+[debug] [2026-06-25T01:16:52.509Z] File C:\Users\ralle\Desktop\gestion-app\functions\index.js changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\Users\\ralle\\Desktop\\gestion-app\\functions\\index.js changed, reloading triggers"}}
+[debug] [2026-06-25T01:16:53.521Z] Validating nodejs source
+[debug] [2026-06-25T01:16:54.760Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1"
+  },
+  "private": true
+}
+[debug] [2026-06-25T01:16:54.761Z] Building nodejs source
+[debug] [2026-06-25T01:16:54.761Z] Failed to find version of module node: reached end of search path C:\Users\ralle\Desktop\gestion-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-06-25T01:16:54.762Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-06-25T01:16:54.774Z] Found firebase-functions binary at 'C:\Users\ralle\Desktop\gestion-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8275
+
+[debug] [2026-06-25T01:16:55.810Z] Got response from /__/functions.yaml {"endpoints":{},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2026-06-25T01:16:59.841Z] defaultcredentials: writing to file C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json
+[debug] [2026-06-25T01:16:59.842Z] Setting GAC to C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ralle\\AppData\\Roaming\\firebase\\r_allendes.osorio_gmail.com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: . {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: ."}}
+[debug] [2026-06-25T01:17:02.214Z] File C:\Users\ralle\Desktop\gestion-app\functions\index.js changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\Users\\ralle\\Desktop\\gestion-app\\functions\\index.js changed, reloading triggers"}}
+[debug] [2026-06-25T01:17:03.215Z] Validating nodejs source
+[debug] [2026-06-25T01:17:04.404Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1"
+  },
+  "private": true
+}
+[debug] [2026-06-25T01:17:04.405Z] Building nodejs source
+[debug] [2026-06-25T01:17:04.405Z] Failed to find version of module node: reached end of search path C:\Users\ralle\Desktop\gestion-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-06-25T01:17:04.407Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-06-25T01:17:04.418Z] Found firebase-functions binary at 'C:\Users\ralle\Desktop\gestion-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8984
+
+[debug] [2026-06-25T01:17:05.421Z] Got response from /__/functions.yaml {"endpoints":{"deleteItem":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"deleteItem"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2026-06-25T01:17:09.457Z] defaultcredentials: writing to file C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json
+[debug] [2026-06-25T01:17:09.458Z] Setting GAC to C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ralle\\AppData\\Roaming\\firebase\\r_allendes.osorio_gmail.com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: deleteItem. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: deleteItem."}}
+[info] +  functions[us-central1-deleteItem]: http function initialized (http://127.0.0.1:5001/gestion-app-core/us-central1/deleteItem). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/gestion-app-core/us-central1/deleteItem)."}}
+[debug] [2026-06-25T01:17:09.990Z] File C:\Users\ralle\Desktop\gestion-app\functions\index.js changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\Users\\ralle\\Desktop\\gestion-app\\functions\\index.js changed, reloading triggers"}}
+[debug] [2026-06-25T01:17:11.004Z] Validating nodejs source
+[debug] [2026-06-25T01:17:12.209Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1"
+  },
+  "private": true
+}
+[debug] [2026-06-25T01:17:12.209Z] Building nodejs source
+[debug] [2026-06-25T01:17:12.209Z] Failed to find version of module node: reached end of search path C:\Users\ralle\Desktop\gestion-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-06-25T01:17:12.210Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-06-25T01:17:12.220Z] Found firebase-functions binary at 'C:\Users\ralle\Desktop\gestion-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8556
+
+[debug] [2026-06-25T01:17:13.249Z] Got response from /__/functions.yaml {"endpoints":{"deleteItem":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"deleteItem"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2026-06-25T01:17:17.288Z] defaultcredentials: writing to file C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json
+[debug] [2026-06-25T01:17:17.288Z] Setting GAC to C:\Users\ralle\AppData\Roaming\firebase\r_allendes.osorio_gmail.com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ralle\\AppData\\Roaming\\firebase\\r_allendes.osorio_gmail.com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: deleteItem. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: deleteItem."}}
